@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pandas
+pillow
+pillow-heif   # photos HEIC d’iPhone (facultatif)
+# Inférence (déjà installés dans le notebook ; facultatifs pour ne servir que les résultats)
+torch
+transformers>=4.49
+accelerate
+bitsandbytes
+peft          # adaptateur LoRA (notebook 03, partie B)
