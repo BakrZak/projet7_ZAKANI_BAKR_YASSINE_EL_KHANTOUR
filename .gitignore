@@ -1,0 +1,25 @@
+# Données Flickr8k : licence de recherche non commerciale, jamais versionnées
+data/*
+!data/README.md
+!data/download_flickr8k.py
+
+# Poids et adaptateur LoRA
+models/
+*.safetensors
+*.bin
+*.pt
+
+# Sorties brutes volumineuses (régénérées par les notebooks 02 et 03)
+results/run_*.json
+
+# Interface
+demo/frontend/node_modules/
+demo/serveur.log
+demo/backend/exemples_test/
+
+# Python et notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env

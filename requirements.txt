@@ -1,0 +1,17 @@
+# Testé sur Google Colab (GPU T4) avec transformers 5.27 et peft 0.22 ; fonctionne aussi avec transformers 4.57
+torch
+torchvision
+transformers>=4.49
+accelerate
+bitsandbytes          # INT8 et NF4 (GPU NVIDIA)
+peft>=0.13            # extension LoRA
+pycocoevalcap         # BLEU, ROUGE-L, CIDEr
+nltk                  # METEOR
+scipy
+pandas
+numpy
+matplotlib
+pillow
+tqdm
+tabulate
+gradio                # démo du notebook 05
