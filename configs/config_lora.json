@@ -1,0 +1,27 @@
+{
+  "model": "SmolVLM-500M",
+  "precision": "fp16",
+  "epochs": 2,
+  "captions_per_image": 1,
+  "batch_size": 8,
+  "grad_accum": 2,
+  "lr": 0.0002,
+  "warmup_ratio": 0.05,
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": "^(?!.*(vision|visual)).*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$",
+  "grad_ckpt": false,
+  "n_train_max": null,
+  "n_dev": 250,
+  "eval_every": 50,
+  "patience": 4,
+  "eval_precisions": [
+    "fp16",
+    "nf4"
+  ],
+  "num_workers": 2,
+  "force_retrain": false
+}

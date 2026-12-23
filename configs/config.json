@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "n_caption": 500,
+  "n_judge": 1000,
+  "image_size": 448,
+  "max_new_tokens": 40,
+  "batch_size": {
+    "fp16": 8,
+    "int8": 8,
+    "nf4": 8
+  },
+  "precisions": [
+    "fp16",
+    "int8",
+    "nf4"
+  ],
+  "models": {
+    "Qwen2-VL-2B": {
+      "hf_id": "Qwen/Qwen2-VL-2B-Instruct",
+      "nested_images": false
+    },
+    "SmolVLM-500M": {
+      "hf_id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "nested_images": true
+    }
+  },
+  "clip_id": "openai/clip-vit-base-patch32",
+  "vram_budget_gb": 12.0,
+  "force_rerun": false,
+  "caption_prompt": "Describe this image in one short sentence.",
+  "judge_prompt": "Here is a candidate caption for the image: \"{caption}\"\nRate how well the caption describes the image on a scale from 1 to 4:\n1 = the caption is unrelated to the image;\n2 = the caption describes minor aspects of the image but does not describe the image;\n3 = the caption almost describes the image, with minor mistakes;\n4 = the caption describes the image without any errors.\nAnswer with a single digit."
+}
