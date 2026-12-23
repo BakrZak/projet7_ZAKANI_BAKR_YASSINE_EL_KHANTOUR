@@ -1,0 +1,5 @@
+modele;precision;identiques;bleu4_vs_fp16;delta_cider;p
+Qwen2-VL-2B;int8;0.446;0.7744;0.0004;0.98
+Qwen2-VL-2B;nf4;0.16;0.5247;0.1073;0
+SmolVLM-500M;int8;0.342;0.6674;0.0066;0.5444
+SmolVLM-500M;nf4;0.036;0.2837;-0.1081;0

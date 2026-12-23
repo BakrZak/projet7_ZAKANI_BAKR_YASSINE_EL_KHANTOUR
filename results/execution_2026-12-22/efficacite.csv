@@ -1,0 +1,7 @@
+model;precision;footprint_gb;pic_vram_gb;ok12;load_s;caption_s_per_img;caption_tok_per_s;judge_s_per_pair
+Qwen2-VL-2B;fp16;4.418;4.8899;true;89.4;0.2739;63.3978;0.1517
+Qwen2-VL-2B;int8;2.445;2.9893;true;19.6;0.7174;23.6295;0.1953
+Qwen2-VL-2B;nf4;1.458;2.0012;true;7.3;0.3061;48.1552;0.1546
+SmolVLM-500M;fp16;1.015;1.319;true;13.9;0.2307;79.6044;0.0754
+SmolVLM-500M;int8;0.604;0.9826;true;2.8;0.7316;25.0346;0.1138
+SmolVLM-500M;nf4;0.398;0.7092;true;3.6;0.3396;56.9699;0.0802
